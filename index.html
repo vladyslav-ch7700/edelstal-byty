@@ -87,56 +87,28 @@
 
   <!-- Fotogaléria -->
   <section id="galeria" class="py-10 max-w-6xl mx-auto px-4">
-    <div class="flex items-end justify-between mb-4">
-      <div>
-        <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider">Fotogaléria & Pôdorys</span>
-        <h2 class="text-2xl font-bold text-slate-900">Prehľad projektu a vizualizácie</h2>
-      </div>
-      <button onclick="openGallery(0)" class="hidden sm:inline-flex items-center space-x-2 text-xs font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 px-3.5 py-2 rounded-lg transition shadow-sm">
-        <i class="fa-solid fa-images text-emerald-600"></i>
-        <span>Zobraziť všetkých 10 fotografií</span>
+    <div class="mb-4">
+      <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider">Fotogaléria &amp; Pôdorys</span>
+      <h2 class="text-2xl font-bold text-slate-900">Prehľad projektu a vizualizácie</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+      <button type="button" onclick="openGallery(0)" class="md:col-span-2 group relative block w-full aspect-[2/1] md:aspect-auto md:h-64 overflow-hidden rounded-2xl border border-slate-200 text-left shadow-sm">
+        <img src="images/edelstal/fasada-den.jpg" alt="" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+        <span class="absolute bottom-3 left-3 rounded-md bg-slate-900/85 px-2.5 py-1 text-xs font-semibold text-white">Vstupná fasáda</span>
+      </button>
+      <button type="button" onclick="openGallery(8)" class=" group relative block w-full aspect-[2/1] md:aspect-auto md:h-64 overflow-hidden rounded-2xl border border-slate-200 text-left shadow-sm">
+        <img src="images/edelstal/zahrada-vecer.jpg" alt="" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+        <span class="absolute bottom-3 left-3 rounded-md bg-slate-900/85 px-2.5 py-1 text-xs font-semibold text-white">Večerný pohľad zo záhrady</span>
+      </button>
+      <button type="button" onclick="openGallery(6)" class=" group relative block w-full aspect-[2/1] md:aspect-auto md:h-64 overflow-hidden rounded-2xl border border-slate-200 text-left shadow-sm">
+        <img src="images/edelstal/pergola-vecer.jpg" alt="" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+        <span class="absolute bottom-3 left-3 rounded-md bg-slate-900/85 px-2.5 py-1 text-xs font-semibold text-white">Terasa s pergolou</span>
       </button>
     </div>
-
-    <!-- Rozkladka koláže -->
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-3 h-[420px] md:h-[480px]">
-      
-      <!-- 1. Fasáda (exterier.jpg) -->
-      <div class="md:col-span-2 relative h-full rounded-2xl overflow-hidden cursor-pointer group shadow-sm border border-slate-200" onclick="openGallery(0)">
-        <img src="exterier.jpg" alt="Exteriér domu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-        <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition"></div>
-      </div>
-
-      <!-- 2. Pôdorys (vykres.png) -->
-      <div class="relative h-full rounded-2xl overflow-hidden cursor-pointer group shadow-sm border border-slate-200 bg-white" onclick="openGallery(1)">
-        <img src="vykres.png" alt="Pôdorys stavby" class="w-full h-full object-contain p-2 group-hover:scale-105 transition duration-500">
-        <span class="absolute bottom-2.5 left-2.5 bg-slate-900/80 text-white text-[11px] font-medium px-2.5 py-1 rounded-md">Pôdorys</span>
-      </div>
-
-      <!-- Pravý stĺpec -->
-      <div class="grid grid-rows-2 gap-3 h-full">
-        <!-- 3. Obývačka (obyvacka1.png) -->
-        <div class="relative h-full rounded-2xl overflow-hidden cursor-pointer group shadow-sm border border-slate-200" onclick="openGallery(2)">
-          <img src="obyvacka1.png" alt="Obývacia izba" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-        </div>
-
-        <!-- 4. Kúpeľňa (bath1.png) -->
-        <div class="relative h-full rounded-2xl overflow-hidden cursor-pointer group shadow-sm border border-slate-200" onclick="openGallery(4)">
-          <img src="bath1.png" alt="Kúpeľňa" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-          <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/60 transition flex flex-col items-center justify-center text-white p-2 text-center">
-            <i class="fa-solid fa-camera text-xl mb-1"></i>
-            <span class="text-xs font-bold uppercase tracking-wider">+6 fotografií</span>
-            <span class="text-[10px] text-slate-300">kuchyňa, interiér a detaily</span>
-          </div>
-        </div>
-      </div>
-
+    <div class="mt-4 flex flex-wrap gap-3">
+      <button type="button" onclick="openGallery(0)" class="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700">Otvoriť celú galériu (20 záberov)</button>
+      <button type="button" onclick="openGallery(11)" class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Zobraziť pôdorys</button>
     </div>
-
-    <button onclick="openGallery(0)" class="sm:hidden mt-3 w-full inline-flex items-center justify-center space-x-2 text-xs font-semibold text-slate-700 bg-white border border-slate-300 py-2.5 rounded-xl transition">
-      <i class="fa-solid fa-images text-emerald-600"></i>
-      <span>Otvoriť celú galériu (10 fotografií)</span>
-    </button>
   </section>
 
   <!-- Tabuľka výmer dvoch bytov -->
@@ -472,20 +444,20 @@
   <!-- Lightbox Slider (všetkých 10 súborov) -->
   <div id="galleryModal" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-sm hidden flex flex-col justify-between p-4 md:p-6" onclick="closeGallery()">
     <div class="flex items-center justify-between text-white w-full max-w-6xl mx-auto" onclick="event.stopPropagation()">
-      <span id="galleryCounter" class="text-sm font-semibold text-slate-300 bg-white/10 px-3 py-1 rounded-full">1 / 10</span>
-      <button class="text-white hover:text-emerald-400 text-2xl transition p-2" onclick="closeGallery()">
+      <span id="galleryCounter" class="text-sm font-semibold text-slate-300 bg-white/10 px-3 py-1 rounded-full">1 / 20</span>
+      <button class="text-white hover:text-emerald-400 text-2xl transition p-2" aria-label="Zavrieť galériu" onclick="closeGallery()">
         <i class="fa-solid fa-xmark"></i>
       </button>
     </div>
 
     <div class="relative flex items-center justify-center flex-1 my-auto max-w-6xl w-full mx-auto" onclick="event.stopPropagation()">
-      <button class="absolute left-2 md:left-4 z-10 bg-black/50 hover:bg-emerald-600 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center transition shadow-lg" onclick="prevImage()">
+      <button class="absolute left-2 md:left-4 z-10 bg-black/50 hover:bg-emerald-600 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center transition shadow-lg" aria-label="Predchádzajúci záber" onclick="prevImage()">
         <i class="fa-solid fa-chevron-left text-lg"></i>
       </button>
 
-      <img id="activeGalleryImage" src="" alt="Galéria" class="max-w-full max-h-[78vh] object-contain rounded-xl shadow-2xl transition duration-200">
+      <img id="activeGalleryImage" alt="Galéria" class="max-w-full max-h-[78vh] object-contain rounded-xl shadow-2xl transition duration-200">
 
-      <button class="absolute right-2 md:right-4 z-10 bg-black/50 hover:bg-emerald-600 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center transition shadow-lg" onclick="nextImage()">
+      <button class="absolute right-2 md:right-4 z-10 bg-black/50 hover:bg-emerald-600 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center transition shadow-lg" aria-label="Ďalší záber" onclick="nextImage()">
         <i class="fa-solid fa-chevron-right text-lg"></i>
       </button>
     </div>
@@ -497,16 +469,86 @@
 
   <script>
     const galleryImages = [
-      'exterier.jpg',
-      'vykres.png',
-      'obyvacka1.png',
-      'kitchen.png',
-      'bath1.png',
-      'obyvacka2.png',
-      'obyvacka3.png',
-      'TV1.png',
-      'bath2.png',
-      'bath3.png'
+      {
+        "src": "images/edelstal/fasada-den.jpg",
+        "alt": "Vstupná fasáda a parkovanie cez deň"
+      },
+      {
+        "src": "images/edelstal/fasada-vecer.jpg",
+        "alt": "Vstupná fasáda s večerným osvetlením"
+      },
+      {
+        "src": "images/edelstal/terasova-fasada-den.jpg",
+        "alt": "Pohľad na fasádu s terasami cez deň"
+      },
+      {
+        "src": "images/edelstal/terasa-den.jpg",
+        "alt": "Detail terasy cez deň"
+      },
+      {
+        "src": "images/edelstal/terasova-fasada-vecer.jpg",
+        "alt": "Pohľad na osvetlenú fasádu s terasami"
+      },
+      {
+        "src": "images/edelstal/terasa-vecer.jpg",
+        "alt": "Detail osvetlenej terasy"
+      },
+      {
+        "src": "images/edelstal/pergola-vecer.jpg",
+        "alt": "Osvetlená terasa s pergolou"
+      },
+      {
+        "src": "images/edelstal/zahrada-den.jpg",
+        "alt": "Pohľad na dom zo záhrady"
+      },
+      {
+        "src": "images/edelstal/zahrada-vecer.jpg",
+        "alt": "Pohľad na osvetlený dom zo záhrady"
+      },
+      {
+        "src": "images/edelstal/terasy-zhora.jpg",
+        "alt": "Večerný pohľad na terasy zhora"
+      },
+      {
+        "src": "exterier.jpg",
+        "alt": "Exteriér domu"
+      },
+      {
+        "src": "vykres.png",
+        "alt": "Pôdorys stavby"
+      },
+      {
+        "src": "obyvacka1.png",
+        "alt": "Obývacia izba"
+      },
+      {
+        "src": "kitchen.png",
+        "alt": "Kuchyňa"
+      },
+      {
+        "src": "bath1.png",
+        "alt": "Kúpeľňa"
+      },
+      {
+        "src": "obyvacka2.png",
+        "alt": "Obývacia izba"
+      },
+      {
+        "src": "obyvacka3.png",
+        "alt": "Obývacia izba"
+      },
+      {
+        "src": "TV1.png",
+        "alt": "Televízna stena"
+      },
+      {
+        "src": "bath2.png",
+        "alt": "Kúpeľňa"
+      },
+      {
+        "src": "bath3.png",
+        "alt": "Kúpeľňa"
+      }
     ];
 
     let currentIdx = 0;
@@ -526,7 +568,9 @@
     function updateGalleryView() {
       const img = document.getElementById('activeGalleryImage');
       const counter = document.getElementById('galleryCounter');
-      img.src = galleryImages[currentIdx];
+      const image = galleryImages[currentIdx];
+      img.alt = image.alt;
+      img.src = image.src;
       counter.innerText = (currentIdx + 1) + ' / ' + galleryImages.length;
     }
 

@@ -9,7 +9,7 @@
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
@@ -38,49 +38,26 @@
   </header>
 
   <!-- Hero sekcia -->
-  <section class="py-10 md:py-14 bg-gradient-to-b from-slate-100 to-slate-50 border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 md:flex items-center justify-between gap-10">
-      <div class="md:w-7/12">
-        <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">
-          Rakúsko · Edelstal (15 min od Bratislavy)
-        </span>
-        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-          Prémiové 3-izbové prízemné apartmány s terasou a predzáhradkou
-        </h1>
-        <p class="mt-4 text-slate-600 text-sm md:text-base leading-relaxed">
-          Kompaktný komorný projekt v pokojnom prostredí rakúskych viníc s výbornou dostupnosťou do Bratislavy aj Viedne. Ku každému bytu prislúcha terasa, súkromná záhrada, pivničná kobka a 2 vyhradené parkovacie miesta.
-        </p>
-
-        <div class="mt-6 flex flex-wrap gap-3 text-xs md:text-sm font-semibold text-slate-700">
-          <div class="flex items-center space-x-2 bg-white px-3.5 py-2 rounded-xl border border-slate-200 shadow-sm">
-            <i class="fa-solid fa-ruler-combined text-emerald-600"></i>
-            <span>Plocha: 78,31 m² a 84,57 m²</span>
-          </div>
-          <div class="flex items-center space-x-2 bg-white px-3.5 py-2 rounded-xl border border-slate-200 shadow-sm">
-            <i class="fa-solid fa-tree text-emerald-600"></i>
-            <span>Vlastná predzáhradka</span>
-          </div>
-          <div class="flex items-center space-x-2 bg-white px-3.5 py-2 rounded-xl border border-slate-200 shadow-sm">
-            <i class="fa-solid fa-car text-emerald-600"></i>
-            <span>2 parkovacie miesta v cene</span>
-          </div>
-        </div>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto grid max-w-6xl items-center gap-6 px-4 py-7 md:grid-cols-[1fr_1.15fr] md:gap-10 md:py-14">
+      <div class="md:col-start-1 md:row-start-1 md:self-end">
+        <p class="mb-2 text-xs font-semibold uppercase tracking-wider text-emerald-700">Edelstal, Rakúsko · pri Bratislave</p>
+        <h1 class="max-w-xl text-3xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-4xl">3-izbové byty s terasou a predzáhradkou v Edelstale</h1>
       </div>
-
-      <!-- Karta ponuky -->
-      <div class="mt-8 md:mt-0 md:w-5/12 bg-white p-6 md:p-7 rounded-2xl border border-slate-200 shadow-sm">
-        <span class="text-xs font-bold uppercase tracking-wide text-slate-400">Dostupné jednotky v projekte</span>
-        <div class="text-3xl font-black text-slate-900 mt-1">2 voľné byty</div>
-        <div class="text-xs text-emerald-700 font-semibold mt-1">Kompletný právny a cezhraničný servis zabezpečený</div>
-        <hr class="my-4 border-slate-100">
-        <ul class="space-y-2.5 text-xs md:text-sm text-slate-600">
-          <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2.5"></i> <strong>1. Byt:</strong> 78,31 m² + 14,8 m² terasa</li>
-          <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2.5"></i> <strong>2. Byt:</strong> 84,57 m² + 14,8 m² terasa</li>
-          <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2.5"></i> V cene: apartmán, terasa, záhrada, 2x parking, pivnica</li>
-        </ul>
-        <a href="#kontakt" class="mt-6 w-full block text-center bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 rounded-xl transition text-sm shadow">
-          Dohodnúť obhliadku
-        </a>
+      <figure class="relative overflow-hidden rounded-2xl bg-slate-100 md:col-start-2 md:row-span-2 md:row-start-1">
+        <button type="button" onclick="openGallery(7)" class="block w-full focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-emerald-600" aria-label="Zväčšiť vizualizáciu domu zo záhrady">
+          <img src="images/edelstal/zahrada-den.jpg" width="1797" height="875" alt="Pohľad zo záhrady na dom s terasami" fetchpriority="high" class="block aspect-[2/1] w-full object-cover md:aspect-[4/3]">
+        </button>
+        <figcaption class="pointer-events-none absolute bottom-3 right-3 rounded-md bg-slate-900/80 px-2.5 py-1 text-xs text-white">Vizualizácia projektu</figcaption>
+      </figure>
+      <div class="md:col-start-1 md:row-start-2 md:self-start">
+        <p class="font-semibold text-slate-900"><span class="text-3xl font-extrabold tracking-tight">359 000 €</span> <span class="text-sm">za každý byt</span></p>
+        <p class="mt-1 text-sm text-slate-600">Cena v stave holobytu. <a href="#poplatky" class="font-medium text-emerald-700 underline underline-offset-2">Poplatky pri kúpe</a></p>
+        <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-600 md:text-base">Dva prízemné byty. Ku každému patrí terasa, vlastná predzáhradka, pivničná kobka a dve parkovacie miesta.</p>
+        <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <a href="#kontakt" class="inline-flex min-h-11 items-center rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800">Dohodnúť obhliadku</a>
+          <a href="#tabulky" class="inline-flex min-h-11 items-center text-sm font-semibold text-slate-800 underline decoration-slate-400 underline-offset-4 hover:text-emerald-700">Porovnať byty</a>
+        </div>
       </div>
     </div>
   </section>
@@ -114,88 +91,100 @@
   <!-- Tabuľka výmer dvoch bytov -->
   <section id="tabulky" class="py-12 bg-white border-y border-slate-200">
     <div class="max-w-6xl mx-auto px-4">
-      <div class="text-center max-w-2xl mx-auto mb-8">
-        <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Podrobná výmera miestností oboch bytov</h2>
-        <p class="text-sm text-slate-500 mt-1">Presné parametre jednotlivých miestností podľa realizačnej projektovej dokumentácie.</p>
+      <h2 class="mb-5 text-2xl font-bold text-slate-900 md:text-3xl">Porovnanie bytov</h2>
+      <div class="mb-4 grid grid-cols-2 gap-3 sm:gap-4">
+        <article class="rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
+          <h3 class="text-sm font-semibold text-slate-700">Byt 1</h3>
+          <p class="mt-1 text-2xl font-extrabold tracking-tight text-slate-900">78,31 m²</p>
+          <p class="mt-1 text-sm text-slate-600">Terasa 14,8 m²</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
+          <h3 class="text-sm font-semibold text-slate-700">Byt 2</h3>
+          <p class="mt-1 text-2xl font-extrabold tracking-tight text-slate-900">84,57 m²</p>
+          <p class="mt-1 text-sm text-slate-600">Terasa 14,8 m²</p>
+        </article>
       </div>
-
-      <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
-        <table class="w-full text-left border-collapse bg-white">
-          <thead>
-            <tr class="bg-slate-100 text-slate-700 text-xs md:text-sm uppercase tracking-wider border-b border-slate-200">
-              <th class="py-3.5 px-4 md:px-6">Miestnosť / Položka</th>
-              <th class="py-3.5 px-4 md:px-6 bg-emerald-50/70 text-emerald-950 font-bold border-l border-slate-200">
-                1. Byt
-              </th>
-              <th class="py-3.5 px-4 md:px-6 bg-slate-50 font-bold border-l border-slate-200">
-                2. Byt
-              </th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-slate-100 text-sm">
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Predsieň</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">8,00 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">9,30 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Obývačka + kuchyňa</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">31,59 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">33,28 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">1. Spálňa</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">13,58 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">14,66 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">2. Spálňa</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">11,55 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">13,88 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Kúpeľňa</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">7,52 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">7,16 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Samostatné WC</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">1,53 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">1,97 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Technická miestnosť</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">4,54 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">4,32 m²</td>
-            </tr>
-            <tr class="bg-emerald-50/60 font-bold text-slate-900 border-t-2 border-emerald-200">
-              <td class="py-3.5 px-4 md:px-6 text-emerald-950 font-black">Úžitková plocha bytu</td>
-              <td class="py-3.5 px-4 md:px-6 border-l border-slate-200 text-emerald-700 text-base font-black">78,31 m²</td>
-              <td class="py-3.5 px-4 md:px-6 border-l border-slate-200 text-slate-900 text-base font-black">84,57 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50 border-t border-slate-200">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Terasa</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">14,80 m²</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">14,80 m²</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Predzáhradka</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 text-emerald-800">V cene</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 text-emerald-800">V cene</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Pivničná kobka</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 text-emerald-800">V cene</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 text-emerald-800">V cene</td>
-            </tr>
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Parkovanie</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-bold text-slate-900">2 parkovacie miesta</td>
-              <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-bold text-slate-900">2 parkovacie miesta</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <p class="mb-5 text-sm text-slate-600">Cena každého bytu je <strong>359 000 €</strong> v stave holobytu. V cene je terasa, predzáhradka, pivničná kobka a dve parkovacie miesta.</p>
+      <details class="group">
+        <summary class="mb-3 w-fit cursor-pointer py-2 text-sm font-semibold text-emerald-800">Podrobná výmera miestností</summary>
+        <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+          <table class="w-full text-left border-collapse bg-white">
+            <thead>
+              <tr class="bg-slate-100 text-slate-700 text-xs md:text-sm uppercase tracking-wider border-b border-slate-200">
+                <th class="py-3.5 px-4 md:px-6">Miestnosť / Položka</th>
+                <th class="py-3.5 px-4 md:px-6 bg-emerald-50/70 text-emerald-950 font-bold border-l border-slate-200">
+                  1. Byt
+                </th>
+                <th class="py-3.5 px-4 md:px-6 bg-slate-50 font-bold border-l border-slate-200">
+                  2. Byt
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-sm">
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Predsieň</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">8,00 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">9,30 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Obývačka + kuchyňa</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">31,59 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">33,28 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">1. Spálňa</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">13,58 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">14,66 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">2. Spálňa</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">11,55 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">13,88 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Kúpeľňa</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">7,52 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">7,16 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Samostatné WC</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">1,53 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">1,97 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Technická miestnosť</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">4,54 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">4,32 m²</td>
+              </tr>
+              <tr class="bg-emerald-50/60 font-bold text-slate-900 border-t-2 border-emerald-200">
+                <td class="py-3.5 px-4 md:px-6 text-emerald-950 font-black">Úžitková plocha bytu</td>
+                <td class="py-3.5 px-4 md:px-6 border-l border-slate-200 text-emerald-700 text-base font-black">78,31 m²</td>
+                <td class="py-3.5 px-4 md:px-6 border-l border-slate-200 text-slate-900 text-base font-black">84,57 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50 border-t border-slate-200">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Terasa</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-semibold">14,80 m²</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-semibold">14,80 m²</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Predzáhradka</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 text-emerald-800">V cene</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 text-emerald-800">V cene</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Pivničná kobka</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 text-emerald-800">V cene</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 text-emerald-800">V cene</td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3 px-4 md:px-6 font-medium text-slate-900">Parkovanie</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 bg-emerald-50/20 font-bold text-slate-900">2 parkovacie miesta</td>
+                <td class="py-3 px-4 md:px-6 border-l border-slate-100 font-bold text-slate-900">2 parkovacie miesta</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
     </div>
   </section>
 
